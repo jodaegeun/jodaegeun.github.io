@@ -9,8 +9,8 @@ website:
   description: "Academic website for Daegeun Jo, postdoctoral researcher in physics at Uppsala University."
   navbar:
     title: false
-    background: dark
-    foreground: light
+    background: light
+    foreground: dark
     pinned: true
     left:
       - href: index.qmd
@@ -36,7 +36,7 @@ website:
 
 format:
   html:
-    theme: darkly
+    theme: cosmo
     anchor-sections: false
     css: styles.css
     toc: true

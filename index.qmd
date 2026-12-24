@@ -10,7 +10,7 @@ toc: false
 <h1 class="profile-name">Daegeun Jo<span>, PhD</span></h1>
 <p class="position">Postdoctoral Researcher</p>
 <p class="affiliation">Department of Physics and Astronomy<br>
-<strong>Uppsala University</strong><br>P.O. Box 516, SE-75120 Uppsala, Sweden</p>
+<strong>Uppsala University</strong><br>P.O. Box 516, SE-75120 Uppsala,&nbsp;Sweden</p>
 
 <p class="topics">Theoretical condensed matter physics<br>Magnetism · Spintronics · Orbitronics</p>
 
