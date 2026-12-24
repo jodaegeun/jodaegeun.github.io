@@ -5,6 +5,21 @@ toc-depth: 3
 
 <p class="research-intro">I work in theoretical condensed matter physics, focusing on novel electromagnetic phenomena in materials. My research spans electronic structure, electromagnetic response, and transport, with particular emphasis on spin and orbital degrees of freedom. An important part is to connect microscopic theoretical mechanisms with experimentally observable signatures.</p>
 
+::: {.feature-grid}
+## Current Focus {.unlisted}
+
+- Spin and orbital transport
+- Magneto-optic effects
+- Altermagnetism
+- Multipolar systems
+
+## Tools {.unlisted}
+
+- Tight-binding model
+- First-principles calculations
+- Linear-response theory
+:::
+
 ::: {.research-block}
 ## Orbitronics and Orbital Transport
 

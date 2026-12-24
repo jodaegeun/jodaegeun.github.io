@@ -26,25 +26,6 @@ toc: false
 
 {{< include _selected-publications.qmd >}}
 
-::: {.feature-grid}
-::: {.feature-card}
-### Current Focus
-
-- Spin and orbital transport
-- Magneto-optic effects
-- Altermagnetism
-- Multipolar systems 
-:::
-
-::: {.feature-card}
-### Tools
-
-- Tight-binding model
-- First-principles calculations
-- Linear-response theory
-:::
-:::
-
 ::: {.contact}
 Contact: [daegeun.jo@physics.uu.se](mailto:daegeun.jo@physics.uu.se)<br>
 Links: [Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en), [Research Gate](https://www.researchgate.net/profile/Daegeun-Jo), [ORCID](https://orcid.org/0000-0002-0655-4552), [GitHub](https://github.com/jodaegeun)

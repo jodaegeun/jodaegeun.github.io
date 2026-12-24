@@ -154,7 +154,7 @@ body.fullcontent main.content:has(.home-page) { width: var(--width); }
 }
 .field em { display: block; }
 .topics { font-size: clamp(1.05rem, 1.6vw, 1.26rem); color: var(--muted); margin: .85rem 0 0; }
-.home-page h2, .home-page h3 {
+.home-page h2, .feature-grid h2 {
   font: 600 .84rem/1.4 var(--sans);
   letter-spacing: .11em;
   text-transform: uppercase;
@@ -170,13 +170,20 @@ body.fullcontent main.content:has(.home-page) { width: var(--width); }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.5rem;
-  margin: 2.6rem 0 1.8rem;
-  padding: 2rem 0;
-  border-block: 1px solid var(--line);
+  margin-top: 2.2rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
 }
-.feature-grid h3 { margin-bottom: .85rem; }
+.feature-grid h2 { margin-bottom: .85rem; }
 .feature-grid ul { padding: 0; list-style: none; margin: 0; }
-.contact { color: var(--muted); font-size: .98rem; line-height: 1.8; }
+.contact {
+  margin-top: 2.6rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .98rem;
+  line-height: 1.8;
+}
 
 /* Bibliography */
 .publication-entry {
