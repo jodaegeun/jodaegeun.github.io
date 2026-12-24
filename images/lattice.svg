@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 190">
+  <defs>
+    <!-- A square lattice, projected along three oblique axes. -->
+    <path id="plane" d="M0 0l82 24m-112 -6l82 24m-112 -6l82 24M0 0l-60 36M41 12l-60 36M82 24l-60 36"/>
+    <path id="posts" d="M0 0v100M41 12v100M82 24v100"/>
+    <circle id="site" r="3.6" stroke="white" stroke-width="1.2"/>
+    <g id="row">
+      <use href="#site"/><use href="#site" x="41" y="12"/><use href="#site" x="82" y="24"/>
+    </g>
+    <g id="layer">
+      <use href="#row"/><use href="#row" x="-30" y="18"/><use href="#row" x="-60" y="36"/>
+    </g>
+  </defs>
+  <g transform="translate(79 15)">
+    <g fill="none" stroke="#bca8ad" stroke-width=".9">
+      <use href="#plane" y="100" opacity=".55"/>
+      <use href="#posts" opacity=".55"/>
+      <use href="#plane" y="50" opacity=".7"/>
+      <use href="#posts" x="-30" y="18" opacity=".8"/>
+      <use href="#posts" x="-60" y="36"/>
+      <use href="#plane"/>
+    </g>
+    <use href="#layer" y="100" fill="#c6a9af"/>
+    <use href="#layer" y="50" fill="#b3858d"/>
+    <use href="#layer" fill="#965564"/>
+    <circle cx="11" cy="80" r="6" fill="#852d40" stroke="white" stroke-width="1.5"/>
+  </g>
+</svg>

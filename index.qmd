@@ -15,9 +15,10 @@ toc: false
 <p class="topics">Theoretical condensed matter physics<br>Magnetism · Spintronics · Orbitronics</p>
 
 ::: {.button-row}
-[Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en){.hero-button}
-[Full CV](files/CV.pdf){.hero-button .hero-button-primary target="_blank" rel="noopener"}
+[<i class="bi bi-mortarboard" aria-hidden="true"></i>Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en){.hero-button}
+[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Full CV](files/CV.pdf){.hero-button .hero-button-primary target="_blank" rel="noopener"}
 :::
+<div class="lattice" aria-hidden="true"><img src="images/lattice.svg" alt=""></div>
 :::
 
 ## Selected Publications
