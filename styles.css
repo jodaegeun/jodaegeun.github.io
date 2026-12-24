@@ -1,13 +1,14 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@400;500&display=swap");
 
 :root {
   color-scheme: light;
-  --paper: #fcfcfa;
-  --ink: #1e2125;
-  --copy: #33383d;
-  --muted: #495058;
-  --link: #205785;
-  --line: #dcdeda;
+  --paper: #fff;
+  --ink: #202023;
+  --copy: #333336;
+  --muted: #55555a;
+  --link: #852d40;
+  --line: #e0dedd;
+  --heading: "IBM Plex Serif", Georgia, serif;
   --type: "IBM Plex Sans", "Helvetica Neue", sans-serif;
   --bs-font-sans-serif: var(--type);
   --width: min(820px, 100% - 6rem);
@@ -22,15 +23,15 @@ body {
   font: 1rem/1.62 var(--type);
 }
 ::selection { color: var(--paper); background: var(--link); }
-h1, h2, h3, .title {
+main h1, main h2, main h3 {
   color: var(--ink);
-  font: 500 1.45rem/1.35 var(--type);
+  font: 500 1.45rem/1.35 var(--heading);
   text-wrap: balance;
 }
 a, .publication-fold-summary {
   color: var(--link);
   text-underline-offset: .22em;
-  text-decoration-color: #9daebd;
+  text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
 }
 a:hover, .publication-fold-summary:hover { color: var(--ink); text-decoration-color: currentColor; }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
@@ -71,11 +72,10 @@ main h2 { margin: 2rem 0 1rem; border: 0; padding: 0; }
   font: 400 .94rem/1.5 var(--type);
   padding: .5rem 0;
 }
-#quarto-header .nav-link:hover, #quarto-header .nav-link.active { color: var(--ink); }
+#quarto-header .nav-link:hover, #quarto-header .nav-link.active { color: var(--link); }
 #quarto-header .active .menu-text {
   text-decoration: underline;
   text-underline-offset: .58em;
-  text-decoration-color: var(--link);
 }
 #quarto-header .compact i { font-size: 1.08rem; }
 #quarto-header #quarto-search .aa-SubmitIcon { color: var(--muted); }
