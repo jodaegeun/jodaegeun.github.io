@@ -5,22 +5,20 @@ toc: false
 
 ::: {.home-page}
 ::: {.profile}
-<img src="images/profile.jpg" alt="Portrait of Daegeun Jo" class="profile-photo" width="4000" height="6000">
+<div class="portrait"><img src="images/profile.jpg" alt="Portrait of Daegeun Jo" class="profile-photo" width="4000" height="6000"></div>
 
 <h1 class="profile-name">Daegeun Jo<span>, PhD</span></h1>
 <p class="position">Postdoctoral Researcher</p>
 <p class="affiliation">Department of Physics and Astronomy<br>
 <strong>Uppsala University</strong><br>P.O. Box 516, SE-75120 Uppsala, Sweden</p>
 
+<p class="topics">Theoretical condensed matter physics<br>Magnetism · Spintronics · Orbitronics</p>
+
 ::: {.button-row}
 [Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en){.hero-button}
 [Full CV](files/CV.pdf){.hero-button .hero-button-primary target="_blank" rel="noopener"}
 :::
 :::
-
-::: {.reading-column}
-<div class="field">Theoretical <em>condensed matter physics</em></div>
-<p class="topics">Magnetism · Spintronics · Orbitronics</p>
 
 ## Selected Publications
 
@@ -29,6 +27,5 @@ toc: false
 ::: {.contact}
 Contact: [daegeun.jo@physics.uu.se](mailto:daegeun.jo@physics.uu.se)<br>
 Links: [Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en), [Research Gate](https://www.researchgate.net/profile/Daegeun-Jo), [ORCID](https://orcid.org/0000-0002-0655-4552), [GitHub](https://github.com/jodaegeun)
-:::
 :::
 :::
