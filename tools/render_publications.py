@@ -244,6 +244,8 @@ def venue_line(fields: dict[str, str]) -> str:
     volume = html.escape(normalize_text(fields.get("volume", "")))
     pages = html.escape(normalize_text(fields.get("pages", "")))
     year = html.escape(extract_year(fields))
+    
+    note = normalize_text(fields.get("note", ""))
     status_text = normalize_text(" ".join([fields.get("journal", ""), fields.get("note", "")])).lower()
     accepted_without_explicit_year = (
         "accepted for publication" in status_text
@@ -257,6 +259,10 @@ def venue_line(fields: dict[str, str]) -> str:
         venue = f"{venue} <strong>{volume}</strong>" if venue else f"<strong>{volume}</strong>"
     if pages:
         venue = f"{venue}, {pages}" if venue else pages
+
+    if note and fields.get("journal", "") and note.lower() != journal.lower():
+        venue = f"{venue}, {html.escape(note)}"
+
     if year and not accepted_without_explicit_year and not venue.endswith(f"({year})"):
         venue = f"{venue} ({year})" if venue else f"({year})"
 

@@ -7,9 +7,15 @@
 <div class="publication-fold-body">
 <div class="publication-list">
 <div class="publication-entry">
+  <div class="publication-authors">Yuto Masuda, Takamasa Hirai, <strong>Daegeun Jo</strong>, Naoki Yano, Peter M. Oppeneer, Hossein Sepehri-Amin, Ken-ichi Uchida, and Kazuya Ando</div>
+  <div class="publication-title">Observation of the orbital Nernst effect</div>
+  <div class="publication-venue"><a href="https://arxiv.org/abs/2609.27604"><em>arXiv</em>:2609.27604 (2026)</a></div>
+</div>
+
+<div class="publication-entry">
   <div class="publication-authors"><strong>Daegeun Jo</strong>, Peter M. Oppeneer, and Mohsen Yarmohammadi</div>
   <div class="publication-title">Interplay of nonrelativistic and relativistic spin splittings in altermagnets</div>
-  <div class="publication-venue"><a href="https://arxiv.org/abs/2608.XXXXX"><em>arXiv</em>:2608.XXXXX (2026)</a></div>
+  <div class="publication-venue"><a href="https://arxiv.org/abs/2608.20528"><em>arXiv</em>:2608.20528 (2026)</a></div>
 </div>
 
 <div class="publication-entry">
@@ -22,15 +28,6 @@
   <div class="publication-authors">Mohsen Yarmohammadi, <strong>Daegeun Jo</strong>, Marco Berritta, Libor Šmejkal, James K. Freericks, and Peter M. Oppeneer</div>
   <div class="publication-title">Giant perpendicular Edelstein polarization in 2D compensated magnets via bichromatic Floquet driving</div>
   <div class="publication-venue"><a href="https://arxiv.org/abs/2606.31867"><em>arXiv</em>:2606.31867 (2026)</a></div>
-</div>
-
-<div class="publication-entry">
-  <div class="publication-authors">Kyung-Hun Ko, <strong>Daegeun Jo</strong>, Peter Oppeneer, Hyun-Woo Lee, and Gyung-Min Choi</div>
-  <div class="publication-title">Electron scattering enhances orbital transport inamorphous Mn</div>
-  <div class="publication-venue"><a href="https://doi.org/10.21203/rs.3.rs-9248804/v1"><em>preprint available at Research Square</em> (2026)</a><span class="publication-metrics">
-  <span class="__dimensions_badge_embed__" data-doi="10.21203/rs.3.rs-9248804/v1" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right"></span>
-  <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.21203/rs.3.rs-9248804/v1"></span>
-</span></div>
 </div>
 
 <div class="publication-entry">
@@ -62,6 +59,15 @@
 <div class="publication-year-group">
   <h3 class="publication-year">2026</h3>
   <div class="publication-list">
+<div class="publication-entry">
+  <div class="publication-authors">Kyung-Hun Ko<sup>†</sup>, <strong>Daegeun Jo</strong><sup>†</sup>, Sumin Kim, Peter Oppeneer, Hyun-Woo Lee, and Gyung-Min Choi</div>
+  <div class="publication-title">Electron scattering effect on orbital transport in highly disordered nanocrystalline Mn</div>
+  <div class="publication-venue"><a href="https://doi.org/10.21203/rs.3.rs-9248804/v1"><em>Nano Letters</em>, accepted for publication</a><span class="publication-metrics">
+  <span class="__dimensions_badge_embed__" data-doi="10.21203/rs.3.rs-9248804/v1" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right"></span>
+  <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.21203/rs.3.rs-9248804/v1"></span>
+</span></div>
+</div>
+
 <div class="publication-entry">
   <div class="publication-authors"><strong>Daegeun Jo</strong> and Peter M. Oppeneer</div>
   <div class="publication-title">Unconventional orbital currents and torques due to ferro-rotational orbital textures</div>
