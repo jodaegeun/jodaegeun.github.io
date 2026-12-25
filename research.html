@@ -52,6 +52,38 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+/* Light and dark theme. Everyone starts with the dark version; the button in the menu switches
+   and the choice is remembered. Runs before the page is drawn, so nothing flashes. */
+(() => {
+  const root = document.documentElement, standard = "dark";
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch {}
+  if (saved !== "dark" && saved !== "light") saved = null;
+  let button = null;
+  const apply = () => {
+    const theme = saved || standard;
+    root.dataset.theme = theme;
+    if (button) {
+      const label = theme === "dark" ? "Switch to light version" : "Switch to dark version";
+      button.setAttribute("aria-label", label); button.title = label;
+      button.firstElementChild.className = theme === "dark" ? "bi bi-sun" : "bi bi-moon";
+    }
+  };
+  apply();
+  document.addEventListener("DOMContentLoaded", () => {
+    button = document.createElement("button");
+    button.type = "button"; button.className = "theme-toggle"; button.innerHTML = '<i aria-hidden="true"></i>';
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch {}
+      apply();
+    });
+    document.querySelector("#quarto-header .navbar-container")?.append(button);
+    apply();
+  });
+})();
+</script>
 
 
 <link rel="stylesheet" href="fonts.css">
@@ -143,7 +175,8 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="orbitronics-and-orbital-transport">Orbitronics and orbital transport</h2>
 </section>
 <figure class="figure">
-  <img src="images/orbitronics.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy" class="figure-img">
+  <img class="for-light figure-img" src="images/orbitronics.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy">
+  <img class="for-dark figure-img" src="images/orbitronics-dark.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy">
   <figcaption>The orbital Hall effect: a current through a metal sends orbitals circulating in opposite directions to opposite edges.</figcaption>
 </figure>
 <div class="topic-text">
@@ -168,7 +201,8 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="emergent-physics-in-altermagnets">Emergent physics in altermagnets</h2>
 </section>
 <figure class="figure">
-  <img src="images/altermagnets.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy" class="figure-img">
+  <img class="for-light figure-img" src="images/altermagnets.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy">
+  <img class="for-dark figure-img" src="images/altermagnets-dark.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy">
   <figcaption>An altermagnet with the rutile structure: the octahedra around opposite spins are rotated by 90° with respect to each other.</figcaption>
 </figure>
 <div class="topic-text">
@@ -193,7 +227,8 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="electromagnetic-responses-and-multipoles">Electromagnetic responses and multipoles</h2>
 </section>
 <figure class="figure">
-  <img src="images/multipoles.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy" class="figure-img">
+  <img class="for-light figure-img" src="images/multipoles.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy">
+  <img class="for-dark figure-img" src="images/multipoles-dark.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy">
   <figcaption>Ferro-rotational order: a structural rotation of the atoms around each site gives rise to an electric hexadecapole, shown by the eight lobes.</figcaption>
 </figure>
 <div class="topic-text">

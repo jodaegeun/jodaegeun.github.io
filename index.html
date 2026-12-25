@@ -52,6 +52,38 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+/* Light and dark theme. Everyone starts with the dark version; the button in the menu switches
+   and the choice is remembered. Runs before the page is drawn, so nothing flashes. */
+(() => {
+  const root = document.documentElement, standard = "dark";
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch {}
+  if (saved !== "dark" && saved !== "light") saved = null;
+  let button = null;
+  const apply = () => {
+    const theme = saved || standard;
+    root.dataset.theme = theme;
+    if (button) {
+      const label = theme === "dark" ? "Switch to light version" : "Switch to dark version";
+      button.setAttribute("aria-label", label); button.title = label;
+      button.firstElementChild.className = theme === "dark" ? "bi bi-sun" : "bi bi-moon";
+    }
+  };
+  apply();
+  document.addEventListener("DOMContentLoaded", () => {
+    button = document.createElement("button");
+    button.type = "button"; button.className = "theme-toggle"; button.innerHTML = '<i aria-hidden="true"></i>';
+    button.addEventListener("click", () => {
+      saved = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", saved); } catch {}
+      apply();
+    });
+    document.querySelector("#quarto-header .navbar-container")?.append(button);
+    apply();
+  });
+})();
+</script>
 
 
 <link rel="stylesheet" href="fonts.css">
