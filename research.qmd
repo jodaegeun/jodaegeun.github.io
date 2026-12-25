@@ -1,30 +1,43 @@
 ---
 title: Research
-toc-depth: 3
+body-classes: research
 ---
 
-<p class="research-intro">I work in theoretical condensed matter physics, focusing on novel electromagnetic phenomena in materials. My research spans electronic structure, electromagnetic response, and transport, with particular emphasis on spin and orbital degrees of freedom. An important part is to connect microscopic theoretical mechanisms with experimentally observable signatures.</p>
+::: {.research-top}
+I work in theoretical condensed matter physics, focusing on novel electromagnetic phenomena in materials. My research spans electronic structure, electromagnetic response, and transport, with particular emphasis on spin and orbital degrees of freedom. An important part is to connect microscopic theoretical mechanisms with experimentally observable signatures.
 
-::: {.feature-grid}
-## Current Focus {.unlisted}
+::: {.research-lists}
+**Current focus**
 
 - Spin and orbital transport
 - Magneto-optic effects
 - Altermagnetism
 - Multipolar systems
 
-## Tools {.unlisted}
+**Tools**
 
 - Tight-binding model
 - First-principles calculations
 - Linear-response theory
 :::
+:::
 
-::: {.research-block}
-## Orbitronics and Orbital Transport
+::: {.topic}
+::: {.topic-head}
+## Orbitronics and orbital transport
+
+:::
+
+```{=html}
+<figure>
+  <img src="images/orbitronics.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy">
+  <figcaption>The orbital Hall effect: a current through a metal sends orbitals circulating in opposite directions to opposite edges.</figcaption>
+</figure>
+```
+
+::: {.topic-text}
 
 Orbitronics extends the concepts of spintronics to the orbital angular momentum of electrons. Although orbital angular momentum is a fundamental quantum degree of freedom, its role in nonequilibrium phenomena has long been underappreciated. My research focuses on how orbital angular momentum is generated and transported in materials, and how it can be converted into the torques or optical signals that can be experimentally detected.
-
 
 **Relevant topics**
 
@@ -37,12 +50,24 @@ Orbitronics extends the concepts of spintronics to the orbital angular momentum 
 - [*npj Spintronics* **2**, 19 (2024)](https://doi.org/10.1038/s44306-024-00023-6)
 - [*Nature* **619**, 52-56 (2023)](https://doi.org/10.1038/s41586-023-06101-9)
 :::
+:::
 
-::: {.research-block}
-## Emergent Physics in Altermagnets
+::: {.topic}
+::: {.topic-head}
+## Emergent physics in altermagnets
+
+:::
+
+```{=html}
+<figure>
+  <img src="images/altermagnets.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy">
+  <figcaption>An altermagnet with the rutile structure: the octahedra around opposite spins are rotated by 90° with respect to each other.</figcaption>
+</figure>
+```
+
+::: {.topic-text}
 
 Altermagnets have recently emerged as a distinct class of magnetic materials beyond conventional ferromagnets and antiferromagnets. They raise a number of open conceptual and technical questions that are still being actively debated. My research aims to identify the unique properties and phenomena that distinguish altermagnets from conventional magnetic systems.
-
 
 **Relevant topics**
 
@@ -55,9 +80,22 @@ Altermagnets have recently emerged as a distinct class of magnetic materials bey
 - [*Phys. Rev. Lett.* **134**, 196703 (2025)](https://doi.org/10.1103/PhysRevLett.134.196703)
 - [*Phys. Rev. Lett.* **135**, 076705 (2025)](https://doi.org/10.1103/lxkx-ypbg)
 :::
+:::
 
-::: {.research-block}
-## Electromagnetic Responses and Multipoles
+::: {.topic}
+::: {.topic-head}
+## Electromagnetic responses and multipoles
+
+:::
+
+```{=html}
+<figure>
+  <img src="images/multipoles.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy">
+  <figcaption>Ferro-rotational order: a structural rotation of the atoms around each site gives rise to an electric hexadecapole, shown by the eight lobes.</figcaption>
+</figure>
+```
+
+::: {.topic-text}
 
 Electromagnetic multipoles are fundamental building blocks for describing symmetry and response in condensed matter systems. Remarkably, higher-order multipoles can couple strongly to spin and orbital degrees of freedom, giving rise to unconventional electromagnetic effects in a wide range of materials. Such phenomena can appear not only in systems with multipolar order, such as altermagnets and ferro-rotational materials, but also in conventional metals.
 
@@ -69,6 +107,7 @@ Electromagnetic multipoles are fundamental building blocks for describing symmet
 
 **Related publications**
 
-- [arXiv:2505.04363 (2026)](https://arxiv.org/abs/2505.04363)
+- [*npj Spintronics* **4**, 22 (2026)](https://doi.org/10.1038/s44306-026-00141-3)
 - [*Nature Physics* **22**, 61-67 (2026)](https://doi.org/10.1038/s41567-025-03100-7)
+:::
 :::

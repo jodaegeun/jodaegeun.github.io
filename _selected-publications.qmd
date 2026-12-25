@@ -1,7 +1,7 @@
 <div class="publication-list">
 <div class="publication-entry">
   <div class="publication-authors"><strong>Daegeun Jo</strong>, Dongwook Go, Yuriy Mokrousov, Peter M. Oppeneer, Sang-Wook Cheong, and Hyun-Woo Lee</div>
-  <div class="publication-title">Weak Ferromagnetism in Altermagnets from Alternating g-Tensor Anisotropy</div>
+  <div class="publication-title">Weak Ferromagnetism in Altermagnets from Alternating <span class="nowrap"><em>g</em>-Tensor</span> Anisotropy</div>
   <div class="publication-venue"><a href="https://doi.org/10.1103/PhysRevLett.134.196703"><em>Phys. Rev. Lett.</em> <strong>134</strong>, 196703 (2025)</a><span class="publication-metrics">
   <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevLett.134.196703" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right"></span>
   <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.1103/PhysRevLett.134.196703"></span>

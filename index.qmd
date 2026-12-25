@@ -1,32 +1,35 @@
 ---
 title: ""
-toc: false
+pagetitle: "Daegeun Jo"
+body-classes: home
 ---
 
-::: {.home-page}
-::: {.profile}
-<div class="portrait"><img src="images/profile.jpg" alt="Portrait of Daegeun Jo" class="profile-photo" width="4000" height="6000"></div>
+::: {.band .profile}
+<img class="portrait" src="images/portrait.jpg" alt="Portrait of Daegeun Jo" width="800" height="1200">
 
-<h1 class="profile-name">Daegeun Jo<span>, PhD</span></h1>
+::: {.profile-text}
+<p class="name" role="heading" aria-level="1">Daegeun Jo</p>
 <p class="position">Postdoctoral Researcher</p>
-<p class="affiliation">Department of Physics and Astronomy<br>
-<strong>Uppsala University</strong><br>P.O. Box 516, SE-75120 Uppsala,&nbsp;Sweden</p>
 
-<p class="topics">Theoretical condensed matter physics<br>Magnetism · Spintronics · Orbitronics</p>
+Department of Physics and Astronomy<br>
+Uppsala University<br>
+P.O. Box 516, SE-75120 Uppsala, Sweden<br>
+[daegeun.jo@physics.uu.se](mailto:daegeun.jo@physics.uu.se)
 
-::: {.button-row}
-[<i class="bi bi-mortarboard" aria-hidden="true"></i>Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en){.hero-button}
-[<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Full CV](files/CV.pdf){.hero-button .hero-button-primary target="_blank" rel="noopener"}
+Theoretical condensed matter physics<br>
+Magnetism · Spintronics · Orbitronics
+
+::: {.buttons}
+[<i class="bi bi-mortarboard-fill" aria-hidden="true"></i>Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&hl=en){.button}
+[<i class="bi bi-file-earmark-text" aria-hidden="true"></i>Full CV (PDF)](files/CV.pdf){.button target="_blank" rel="noopener"}
 :::
-<div class="lattice" aria-hidden="true"><img src="images/lattice.svg" alt=""></div>
+:::
 :::
 
-## Selected Publications
+::: {.home-section}
+## Selected publications
 
 {{< include _selected-publications.qmd >}}
 
-::: {.contact}
-Contact: [daegeun.jo@physics.uu.se](mailto:daegeun.jo@physics.uu.se)<br>
-Links: [Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en), [Research Gate](https://www.researchgate.net/profile/Daegeun-Jo), [ORCID](https://orcid.org/0000-0002-0655-4552), [GitHub](https://github.com/jodaegeun)
-:::
+[All publications](publications/index.qmd)
 :::

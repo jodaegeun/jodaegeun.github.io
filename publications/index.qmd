@@ -1,8 +1,6 @@
 ---
 title: Publications
-toc: false
+body-classes: publications
 ---
 
-::: {.publications-page}
 {{< include _publications-content.qmd >}}
-:::

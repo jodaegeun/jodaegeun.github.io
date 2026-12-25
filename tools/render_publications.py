@@ -273,8 +273,19 @@ def venue_line(fields: dict[str, str]) -> str:
     return venue
 
 
+def format_title(raw: str) -> str:
+    """Set inline maths in italics and chemical formulas with subscripts."""
+    raw = re.sub(r"\$([A-Za-z])\$", r"<<\1>>", raw)
+    title = html.escape(normalize_text(raw))
+    title = re.sub(r"&lt;&lt;([A-Za-z])&gt;&gt;", r"<em>\1</em>", title)
+    title = re.sub(r"(<em>\w</em>-\w+)", r'<span class="nowrap">\1</span>', title)
+    for formula in ("Fe3GeTe2", "Al2O3"):
+        title = title.replace(formula, re.sub(r"(\d)", r"<sub>\1</sub>", formula))
+    return title
+
+
 def format_entry(fields: dict[str, str]) -> str:
-    title = html.escape(normalize_text(fields.get("title", "")))
+    title = format_title(fields.get("title", ""))
     authors = author_line(fields.get("author", ""))
     venue = venue_line(fields)
     badges = metric_badges(fields)
@@ -313,7 +324,7 @@ def grouped_entries_html(entries: list[dict[str, str]]) -> str:
         groups.append(
             "\n".join(
                 [
-                    '<div class="publication-year-group">',
+                    f'<div class="publication-year-group">',
                     f'  <h3 class="publication-year">{html.escape(year)}</h3>',
                     '  <div class="publication-list">',
                     group_html,
@@ -331,99 +342,24 @@ def build_page(entries: dict[str, list[dict[str, str]]]) -> str:
     preprints = entries["preprints"]
 
     publication_html = grouped_entries_html(publications)
-    preprint_html = "\n\n".join(format_entry(entry) for entry in sorted(preprints, key=year_sort_value, reverse=True))
+    preprint_html = grouped_entries_html(preprints)
 
     return f"""<p class="publication-note">† indicates equal contribution.</p>
 
-## Preprints
-
-<details class="publication-fold">
-<summary class="publication-fold-summary">Show preprints</summary>
-<div class="publication-fold-body">
-<div class="publication-list">
+<details class="preprints">
+<summary><span class="preprints-title" role="heading" aria-level="2">Preprints</span> <span class="preprints-toggle"></span></summary>
+<div class="preprints-body">
 {preprint_html}
 </div>
-</div>
 </details>
+<script src="../js/preprints.js" defer></script>
 
-## Peer-Reviewed Articles
+## Peer-reviewed articles
 
 {publication_html}
 
 <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 <script async src="https://badge.dimensions.ai/badge.js"></script>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {{
-  const fold = document.querySelector(".publication-fold");
-  if (!fold) return;
-
-  const summary = fold.querySelector(".publication-fold-summary");
-  const body = fold.querySelector(".publication-fold-body");
-  if (!summary || !body) return;
-
-  let isAnimating = false;
-
-  const finishOpen = () => {{
-    body.style.height = "auto";
-    body.style.overflow = "visible";
-    body.style.transition = "";
-    body.style.opacity = "1";
-    body.style.transform = "translateY(0)";
-    isAnimating = false;
-  }};
-
-  const finishClose = () => {{
-    fold.open = false;
-    body.style.height = "";
-    body.style.overflow = "";
-    body.style.transition = "";
-    body.style.opacity = "";
-    body.style.transform = "";
-    isAnimating = false;
-  }};
-
-  summary.addEventListener("click", (event) => {{
-    event.preventDefault();
-    if (isAnimating) return;
-
-    const isOpen = fold.open;
-    isAnimating = true;
-    body.style.overflow = "hidden";
-
-    if (!isOpen) {{
-      fold.open = true;
-      body.style.height = "0px";
-      body.style.opacity = "0";
-      body.style.transform = "translateY(-6px)";
-      const endHeight = body.scrollHeight;
-
-      requestAnimationFrame(() => {{
-        body.style.transition = "height 360ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease, transform 360ms cubic-bezier(0.22, 1, 0.36, 1)";
-        body.style.height = `${{endHeight}}px`;
-        body.style.opacity = "1";
-        body.style.transform = "translateY(0)";
-      }});
-
-      body.addEventListener("transitionend", finishOpen, {{ once: true }});
-      return;
-    }}
-
-    body.style.height = `${{body.offsetHeight}}px`;
-    body.style.opacity = "1";
-    body.style.transform = "translateY(0)";
-
-    requestAnimationFrame(() => {{
-      body.style.transition = "height 280ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease, transform 280ms cubic-bezier(0.4, 0, 0.2, 1)";
-      body.style.height = "0px";
-      body.style.opacity = "0";
-      body.style.transform = "translateY(-4px)";
-    }});
-
-    body.addEventListener("transitionend", finishClose, {{ once: true }});
-  }});
-}});
-</script>
 """
 
 

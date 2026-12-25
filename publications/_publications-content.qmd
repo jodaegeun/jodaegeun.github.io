@@ -1,11 +1,11 @@
 <p class="publication-note">† indicates equal contribution.</p>
 
-## Preprints
-
-<details class="publication-fold">
-<summary class="publication-fold-summary">Show preprints</summary>
-<div class="publication-fold-body">
-<div class="publication-list">
+<details class="preprints">
+<summary><span class="preprints-title" role="heading" aria-level="2">Preprints</span> <span class="preprints-toggle"></span></summary>
+<div class="preprints-body">
+<div class="publication-year-group">
+  <h3 class="publication-year">2026</h3>
+  <div class="publication-list">
 <div class="publication-entry">
   <div class="publication-authors">Yuto Masuda, Takamasa Hirai, <strong>Daegeun Jo</strong>, Naoki Yano, Peter M. Oppeneer, Hossein Sepehri-Amin, Ken-ichi Uchida, and Kazuya Ando</div>
   <div class="publication-title">Observation of the orbital Nernst effect</div>
@@ -29,19 +29,34 @@
   <div class="publication-title">Giant perpendicular Edelstein polarization in 2D compensated magnets via bichromatic Floquet driving</div>
   <div class="publication-venue"><a href="https://arxiv.org/abs/2606.31867"><em>arXiv</em>:2606.31867 (2026)</a></div>
 </div>
+  </div>
+</div>
 
+<div class="publication-year-group">
+  <h3 class="publication-year">2025</h3>
+  <div class="publication-list">
 <div class="publication-entry">
   <div class="publication-authors">Nikhil Vijayan, Durgesh Kumar, Ao Du, Mirco Sastges, Lei Gao, Zijie Xiao, Dongwook Go, José Omar Ledesma-Martin, Hai I. Wang, <strong>Daegeun Jo</strong>, Peter M. Oppeneer, Rahul Gupta, Gerhard Jakob, Sachin Krishnia, Yuriy Mokrousov, and Mathias Kläui</div>
   <div class="publication-title">Itinerant Orbital Hall Effect Mechanism Leading to Large Negative Orbital Torques from Light Metal Vanadium</div>
   <div class="publication-venue"><a href="https://arxiv.org/abs/2508.16339"><em>arXiv</em>:2508.16339 (2025)</a></div>
 </div>
+  </div>
+</div>
 
+<div class="publication-year-group">
+  <h3 class="publication-year">2024</h3>
+  <div class="publication-list">
 <div class="publication-entry">
   <div class="publication-authors">Juan Carlos Idrobo, Ján Rusz, Gopal Datt, <strong>Daegeun Jo</strong>, Sanaz Alikhah, David Muradas, Ulrich Noumbe, M. Venkata Kamalakar, and Peter M. Oppeneer</div>
   <div class="publication-title">Direct observation of nanometer-scale orbital angular momentum accumulation</div>
   <div class="publication-venue"><a href="https://arxiv.org/abs/2403.09269"><em>arXiv</em>:2403.09269 (2024)</a></div>
 </div>
+  </div>
+</div>
 
+<div class="publication-year-group">
+  <h3 class="publication-year">2023</h3>
+  <div class="publication-list">
 <div class="publication-entry">
   <div class="publication-authors">Junyeon Kim, Jun Uzuhashi, Dongwook Go, <strong>Daegeun Jo</strong>, Tadakatsu Ohkubo, Seiji Mitani, Hyun-Woo Lee, and YoshiChika Otani</div>
   <div class="publication-title">Emerging effects of oxygen accumulation on orbital torque</div>
@@ -50,11 +65,13 @@
   <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.21203/rs.3.rs-2451981/v1"></span>
 </span></div>
 </div>
+  </div>
 </div>
 </div>
 </details>
+<script src="../js/preprints.js" defer></script>
 
-## Peer-Reviewed Articles
+## Peer-reviewed articles
 
 <div class="publication-year-group">
   <h3 class="publication-year">2026</h3>
@@ -138,7 +155,7 @@
 
 <div class="publication-entry">
   <div class="publication-authors"><strong>Daegeun Jo</strong>, Dongwook Go, Yuriy Mokrousov, Peter M. Oppeneer, Sang-Wook Cheong, and Hyun-Woo Lee</div>
-  <div class="publication-title">Weak Ferromagnetism in Altermagnets from Alternating g-Tensor Anisotropy</div>
+  <div class="publication-title">Weak Ferromagnetism in Altermagnets from Alternating <span class="nowrap"><em>g</em>-Tensor</span> Anisotropy</div>
   <div class="publication-venue"><a href="https://doi.org/10.1103/PhysRevLett.134.196703"><em>Phys. Rev. Lett.</em> <strong>134</strong>, 196703 (2025)</a><span class="publication-metrics">
   <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevLett.134.196703" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right"></span>
   <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.1103/PhysRevLett.134.196703"></span>
@@ -243,7 +260,7 @@
 
 <div class="publication-entry">
   <div class="publication-authors">Kaixuan Zhang, Seungyun Han, Youjin Lee, Matthew J. Coak, Junghyun Kim, Inho Hwang, Suhan Son, Jeacheol Shin, Mijin Lim, <strong>Daegeun Jo</strong>, Kyoo Kim, Dohun Kim, Hyun-Woo Lee, and Je-Geun Park</div>
-  <div class="publication-title">Gigantic Current Control of Coercive Field and Magnetic Memory Based on Nanometer-Thin Ferromagnetic van der Waals Fe3GeTe2</div>
+  <div class="publication-title">Gigantic Current Control of Coercive Field and Magnetic Memory Based on Nanometer-Thin Ferromagnetic van der Waals Fe<sub>3</sub>GeTe<sub>2</sub></div>
   <div class="publication-venue"><a href="https://doi.org/10.1002/adma.202004110"><em>Advanced Materials</em> <strong>33</strong>, 2004110 (2021)</a><span class="publication-metrics">
   <span class="__dimensions_badge_embed__" data-doi="10.1002/adma.202004110" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right"></span>
   <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.1002/adma.202004110"></span>
@@ -252,7 +269,7 @@
 
 <div class="publication-entry">
   <div class="publication-authors">Junyeon Kim, Dongwook Go, Hanshen Tsai, <strong>Daegeun Jo</strong>, Kouta Kondou, Hyun-Woo Lee, and YoshiChika Otani</div>
-  <div class="publication-title">Nontrivial torque generation by orbital angular momentum injection in ferromagnetic-metal/Cu/Al2O3 trilayers</div>
+  <div class="publication-title">Nontrivial torque generation by orbital angular momentum injection in ferromagnetic-metal/Cu/Al<sub>2</sub>O<sub>3</sub> trilayers</div>
   <div class="publication-venue"><a href="https://doi.org/10.1103/PhysRevB.103.L020407"><em>Phys. Rev. B</em> <strong>103</strong>, L020407 (2021)</a><span class="publication-metrics">
   <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevB.103.L020407" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right"></span>
   <span class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="10.1103/PhysRevB.103.L020407"></span>
@@ -300,75 +317,3 @@
 
 <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 <script async src="https://badge.dimensions.ai/badge.js"></script>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  const fold = document.querySelector(".publication-fold");
-  if (!fold) return;
-
-  const summary = fold.querySelector(".publication-fold-summary");
-  const body = fold.querySelector(".publication-fold-body");
-  if (!summary || !body) return;
-
-  let isAnimating = false;
-
-  const finishOpen = () => {
-    body.style.height = "auto";
-    body.style.overflow = "visible";
-    body.style.transition = "";
-    body.style.opacity = "1";
-    body.style.transform = "translateY(0)";
-    isAnimating = false;
-  };
-
-  const finishClose = () => {
-    fold.open = false;
-    body.style.height = "";
-    body.style.overflow = "";
-    body.style.transition = "";
-    body.style.opacity = "";
-    body.style.transform = "";
-    isAnimating = false;
-  };
-
-  summary.addEventListener("click", (event) => {
-    event.preventDefault();
-    if (isAnimating) return;
-
-    const isOpen = fold.open;
-    isAnimating = true;
-    body.style.overflow = "hidden";
-
-    if (!isOpen) {
-      fold.open = true;
-      body.style.height = "0px";
-      body.style.opacity = "0";
-      body.style.transform = "translateY(-6px)";
-      const endHeight = body.scrollHeight;
-
-      requestAnimationFrame(() => {
-        body.style.transition = "height 360ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease, transform 360ms cubic-bezier(0.22, 1, 0.36, 1)";
-        body.style.height = `${endHeight}px`;
-        body.style.opacity = "1";
-        body.style.transform = "translateY(0)";
-      });
-
-      body.addEventListener("transitionend", finishOpen, { once: true });
-      return;
-    }
-
-    body.style.height = `${body.offsetHeight}px`;
-    body.style.opacity = "1";
-    body.style.transform = "translateY(0)";
-
-    requestAnimationFrame(() => {
-      body.style.transition = "height 280ms cubic-bezier(0.4, 0, 0.2, 1), opacity 180ms ease, transform 280ms cubic-bezier(0.4, 0, 0.2, 1)";
-      body.style.height = "0px";
-      body.style.opacity = "0";
-      body.style.transform = "translateY(-4px)";
-    });
-
-    body.addEventListener("transitionend", finishClose, { once: true });
-  });
-});
-</script>
