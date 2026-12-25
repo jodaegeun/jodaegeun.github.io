@@ -30,7 +30,8 @@ I work in theoretical condensed matter physics, focusing on novel electromagneti
 
 ```{=html}
 <figure>
-  <img src="images/orbitronics.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy">
+  <img class="for-light" src="images/orbitronics.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy">
+  <img class="for-dark" src="images/orbitronics-dark.jpg" alt="Illustration of the orbital Hall effect in a metal film. A current runs along the middle; ring-shaped orbitals circulating in opposite directions, in amber and blue, collect at opposite edges." width="1320" height="1100" loading="lazy">
   <figcaption>The orbital Hall effect: a current through a metal sends orbitals circulating in opposite directions to opposite edges.</figcaption>
 </figure>
 ```
@@ -62,7 +63,8 @@ Orbitronics extends the concepts of spintronics to the orbital angular momentum 
 
 ```{=html}
 <figure>
-  <img src="images/altermagnets.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy">
+  <img class="for-light" src="images/altermagnets.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy">
+  <img class="for-dark" src="images/altermagnets-dark.jpg" alt="Illustration of the rutile crystal structure of an altermagnet. Corner-sharing octahedra of white nonmagnetic atoms surround magnetic atoms with spin up, in amber, and spin down, in blue. The two kinds of octahedra are rotated by 90 degrees with respect to each other." width="1320" height="1100" loading="lazy">
   <figcaption>An altermagnet with the rutile structure: the octahedra around opposite spins are rotated by 90° with respect to each other.</figcaption>
 </figure>
 ```
@@ -94,7 +96,8 @@ Altermagnets have recently emerged as a distinct class of magnetic materials bey
 
 ```{=html}
 <figure>
-  <img src="images/multipoles.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy">
+  <img class="for-light" src="images/multipoles.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy">
+  <img class="for-dark" src="images/multipoles-dark.jpg" alt="Illustration of ferro-rotational order. The four atoms around each site are rotated away from the lattice lines, and each site carries an eight-lobed electric hexadecapole." width="1320" height="1100" loading="lazy">
   <figcaption>Ferro-rotational order: a structural rotation of the atoms around each site gives rise to an electric hexadecapole, shown by the eight lobes.</figcaption>
 </figure>
 ```

@@ -216,6 +216,10 @@ int main(int ac, char **av) {
   BG = hex(0xffffff);
   ALB[RED] = hex(0xdba047); ALB[BLUE] = hex(0x3a779f); ALB[PALE] = hex(0xd9dcde); ALB[SLAB] = hex(0xe9edef);
   ALB[DARKRED] = hex(0x8a5c1f); ALB[DARKBLUE] = hex(0x234a63); rutile(); ALB[WHITE] = hex(0xf4f6f7); ALB[GOLD] = hex(0x8c989f);
+  if (getenv("DARK")) {                   /* colours for the dark version of the site */
+    BG = hex(0x1c2227); ALB[RED] = hex(0xc8924a); ALB[BLUE] = hex(0x4685ab); ALB[PALE] = hex(0x7f8c94); ALB[SLAB] = hex(0x46535c);
+    ALB[DARKRED] = hex(0xe9cb99); ALB[DARKBLUE] = hex(0xa9cde2); ALB[WHITE] = hex(0xb9c2c7); ALB[GOLD] = hex(0x93a1aa);
+  }
   V eye, at; float fov;
   if (scene == 1) {
     eye = v(1.5f, 6.6f, 8.6f); at = v(-.36f, -.2f, .42f); fov = 2.0f;
