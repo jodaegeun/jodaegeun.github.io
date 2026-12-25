@@ -47,8 +47,10 @@ Orbitronics extends the concepts of spintronics to the orbital angular momentum 
 
 **Related publications**
 
-- [*npj Spintronics* **2**, 19 (2024)](https://doi.org/10.1038/s44306-024-00023-6)
-- [*Nature* **619**, 52-56 (2023)](https://doi.org/10.1038/s41586-023-06101-9)
+::: {.related}
+- [Spintronics meets orbitronics: Emergence of orbital angular momentum in solids](https://doi.org/10.1038/s44306-024-00023-6)<br>*npj Spintronics* **2**, 19 (2024)
+- [Observation of the orbital Hall effect in a light metal Ti](https://doi.org/10.1038/s41586-023-06101-9)<br>*Nature* **619**, 52-56 (2023)
+:::
 :::
 :::
 
@@ -77,8 +79,10 @@ Altermagnets have recently emerged as a distinct class of magnetic materials bey
 
 **Related publications**
 
-- [*Phys. Rev. Lett.* **134**, 196703 (2025)](https://doi.org/10.1103/PhysRevLett.134.196703)
-- [*Phys. Rev. Lett.* **135**, 076705 (2025)](https://doi.org/10.1103/lxkx-ypbg)
+::: {.related}
+- [Weak Ferromagnetism in Altermagnets from Alternating *g*-Tensor Anisotropy](https://doi.org/10.1103/PhysRevLett.134.196703)<br>*Phys. Rev. Lett.* **134**, 196703 (2025)
+- [Harnessing Magnetic Octupole Hall Effect to Induce Torque in Altermagnets](https://doi.org/10.1103/lxkx-ypbg)<br>*Phys. Rev. Lett.* **135**, 076705 (2025)
+:::
 :::
 :::
 
@@ -107,7 +111,9 @@ Electromagnetic multipoles are fundamental building blocks for describing symmet
 
 **Related publications**
 
-- [*npj Spintronics* **4**, 22 (2026)](https://doi.org/10.1038/s44306-026-00141-3)
-- [*Nature Physics* **22**, 61-67 (2026)](https://doi.org/10.1038/s41567-025-03100-7)
+::: {.related}
+- [Unconventional orbital currents and torques due to ferro-rotational orbital textures](https://doi.org/10.1038/s44306-026-00141-3)<br>*npj Spintronics* **4**, 22 (2026)
+- [Electric toroidal invariance generates distinct transverse electromagnetic responses](https://doi.org/10.1038/s41567-025-03100-7)<br>*Nature Physics* **22**, 61-67 (2026)
+:::
 :::
 :::

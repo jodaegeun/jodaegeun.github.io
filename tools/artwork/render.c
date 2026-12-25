@@ -197,31 +197,31 @@ static V trace1(V o, V d, int depth, float *hitT) {
   }
   V c = had(a, light);
   V r = sub(d, mul(n, 2*dot(d, n))); float fr = powf(1-cl(-dot(d, n), 0, 1), 5);
-  float gl = m == SLAB ? .05f : m == WHITE || m == PALE ? .05f : .045f;
-  float ks = gl+(m == SLAB ? .22f : .5f)*fr;
+  float gl = m == SLAB ? .05f : m == WHITE ? .05f : .045f;
+  float ks = .35f*gl+(m == SLAB ? .22f : .5f)*fr;
   if (!depth) { float tt; V rc = trace1(add(p, mul(n, .01f)), r, 1, &tt); c = add(mul(c, 1-ks*.6f), mul(rc, ks*(.4f+.6f*oc))); }
-  float sp = powf(cl(dot(r, l), 0, 1), 60)*sh; c = add(c, mul(v(1,1,1), .32f*sp*(m == SLAB ? .2f : 1)));
+  float sp = .35f*powf(cl(dot(r, l), 0, 1), 28)*sh; c = add(c, mul(v(1,1,1), .32f*sp*(m == SLAB ? .2f : 1)));
   if (!depth) { float s = scene == 2 ? 99 : scene == 1 ? 12.0f : 8.7f, f = 1-expf(-powf(fmaxf(0, t-s*.62f)/(s*.55f), 2)); c = mix(c, BG, f); }
   return c;
 }
 static V trace(V o, V d, int depth) {
   float t; V c = trace1(o, d, depth, &t);
-  if (scene == 2 && !depth) { V tint[2] = {v(1.0f, .70f, .30f), v(.32f, .64f, .92f)}; c = glass(o, d, t, c, tint); }
+  if (scene == 2 && !depth) { V tint[2] = {v(.86f, .68f, .40f), v(.42f, .62f, .76f)}; c = glass(o, d, t, c, tint); }
   return c;
 }
 static float lin(int c) { float x = c/255.f; return x < .04045f ? x/12.92f : powf((x+.055f)/1.055f, 2.4f); }
 static V hex(int h) { return v(lin(h>>16), lin(h>>8&255), lin(h&255)); }
 int main(int ac, char **av) {
   scene = atoi(av[1]); sheet = ac > 5; int W = atoi(av[2]), H = atoi(av[3]), S = atoi(av[4]);
-  BG = hex(0xeef3f6);
-  ALB[RED] = hex(0xeba23a); ALB[BLUE] = hex(0x2f7ba6); ALB[PALE] = hex(0xd3dce1); ALB[SLAB] = hex(0xc9d8e0);
-  ALB[DARKRED] = hex(0xa8641a); ALB[DARKBLUE] = hex(0x1b4965); rutile(); ALB[WHITE] = hex(0xf4f6f7); ALB[GOLD] = hex(0x7f9bab);
+  BG = hex(0xffffff);
+  ALB[RED] = hex(0xdba047); ALB[BLUE] = hex(0x3a779f); ALB[PALE] = hex(0xd9dcde); ALB[SLAB] = hex(0xe9edef);
+  ALB[DARKRED] = hex(0x8a5c1f); ALB[DARKBLUE] = hex(0x234a63); rutile(); ALB[WHITE] = hex(0xf4f6f7); ALB[GOLD] = hex(0x8c989f);
   V eye, at; float fov;
   if (scene == 1) {
-    eye = v(1.7f, 5.3f, 7.4f); at = v(0, -.3f, .1f); fov = 1.85f;
+    eye = v(1.5f, 6.6f, 8.6f); at = v(-.36f, -.2f, .42f); fov = 2.0f;
     srand(4);
 #define R01 (rand()/(float)RAND_MAX)
-    for (int i = -4; i < 4; i++) {
+    for (int i = -4; i < 3; i++) {
       float z = i*1.75f+.6f;
       obj[nobj++] = (Obj){1, v(-2.18f, .5f+.15f*R01, z), 1, R01*6.28f, 0};
       obj[nobj++] = (Obj){2, v(2.18f, .5f+.15f*R01, z), 1, R01*6.28f, 0};

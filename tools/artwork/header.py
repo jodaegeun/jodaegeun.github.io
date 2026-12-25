@@ -3,7 +3,7 @@
 an abstract take on the orbital Hall effect. Needs numpy and cairocffi."""
 import sys
 import numpy as np, cairocffi as cairo
-RED, BLUE, WINE = (0.87,0.55,0.13), (0.13,0.42,0.59), (0.38,0.47,0.53)
+RED, BLUE, WINE = (0.76,0.55,0.24), (0.16,0.38,0.52), (0.38,0.45,0.50)
 
 def smooth(x, a, b):
     t = np.clip((x - a) / (b - a), 0, 1); return t * t * t * (t * (6 * t - 15) + 10)
@@ -12,7 +12,7 @@ def draw(name, W, H, spread, radius, x0, pitch, mid):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
     c.set_line_join(cairo.LINE_JOIN_ROUND)
     x = np.linspace(-0.05 * W, 1.1 * W, 2600)
-    n = 46
+    n = 18
     for sign, color in ((1, BLUE), (-1, RED)):
         split = smooth(x, (x0 - 0.04) * W, 0.98 * W)
         grow = smooth(x, (x0 - 0.12) * W, 0.90 * W)
@@ -27,7 +27,7 @@ def draw(name, W, H, spread, radius, x0, pitch, mid):
             fade = smooth(x, (x0 - 0.16) * W, (x0 + 0.24) * W)
             k = 13
             for j in range(0, len(x) - k, k):
-                al = fade[j] * (0.10 + 0.62 * depth[j] ** 2)
+                al = fade[j] * (0.10 + 0.42 * depth[j] ** 2)
                 if al < 0.01: continue
                 mix = grow[j]
                 c.set_source_rgba(*[WINE[q] * (1 - mix) + color[q] * mix for q in range(3)], al)

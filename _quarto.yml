@@ -6,7 +6,8 @@ project:
   resources:
     - fonts
     - fonts.css
-    - images
+    - "images/*.jpg"
+    - "images/*.webp"
     - js
 
 website:

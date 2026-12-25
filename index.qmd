@@ -9,20 +9,21 @@ body-classes: home
 
 ::: {.profile-text}
 <p class="name" role="heading" aria-level="1">Daegeun Jo</p>
-<p class="position">Postdoctoral Researcher</p>
+<p class="position">Postdoctoral Researcher, <span class="nowrap">Uppsala University</span></p>
 
-Department of Physics and Astronomy<br>
-Uppsala University<br>
-P.O. Box 516, SE-75120 Uppsala, Sweden<br>
-[daegeun.jo@physics.uu.se](mailto:daegeun.jo@physics.uu.se)
-
-Theoretical condensed matter physics<br>
-Magnetism · Spintronics · Orbitronics
-
-::: {.buttons}
-[<i class="bi bi-mortarboard-fill" aria-hidden="true"></i>Google Scholar](https://scholar.google.com/citations?user=lz9PnqEAAAAJ&hl=en){.button}
-[<i class="bi bi-file-earmark-text" aria-hidden="true"></i>Full CV (PDF)](files/CV.pdf){.button target="_blank" rel="noopener"}
-:::
+```{=html}
+<div class="field"><p>Theoretical condensed matter physics<br>Magnetism · Spintronics · Orbitronics</p></div>
+<div class="details">
+<ul class="contact">
+<li><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Department of Physics and Astronomy<br>Uppsala University<br>P.O. Box 516, SE-75120 Uppsala, Sweden</span></li>
+</ul>
+<ul class="profiles">
+<li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:daegeun.jo@physics.uu.se">daegeun.jo@physics.uu.se</a></li>
+<li><i class="bi bi-mortarboard" aria-hidden="true"></i><a href="https://scholar.google.com/citations?user=lz9PnqEAAAAJ&amp;hl=en">Google Scholar</a></li>
+<li><i class="bi bi-file-earmark-text" aria-hidden="true"></i><a href="files/CV.pdf" target="_blank" rel="noopener">Full CV (PDF)</a></li>
+</ul>
+</div>
+```
 :::
 :::
 
